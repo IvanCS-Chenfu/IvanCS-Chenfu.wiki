@@ -3,10 +3,6 @@
         - [Piero](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-IvanCS-Chenfu/tree/master)
         - [TFG](https://github.com/IvanCS-Chenfu/IvanCS-Chenfu/wiki/TFG)
    - Información
-        - Español
-             - [ROS](https://github.com/IvanCS-Chenfu/IvanCS-Chenfu/wiki/ROS_Espa%C3%B1ol)
-             - Gazebo
-             - [ESP32](https://github.com/IvanCS-Chenfu/ESP32/wiki)
-        - English 
-             - ROS
-             - Gazebo
+        - [ROS](https://github.com/IvanCS-Chenfu/IvanCS-Chenfu/wiki/ROS_Espa%C3%B1ol)
+        - Gazebo
+        - [ESP32](https://github.com/IvanCS-Chenfu/ESP32/wiki)
