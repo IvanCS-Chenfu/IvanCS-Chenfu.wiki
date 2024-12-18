@@ -4,7 +4,7 @@
 ### Futuro Ingeniero Robótico
 Estoy estudiando el Grado de Ingeniería Electrónica Robótica y Mecatrónica en la Universidad de Málaga desde 2021.
 
-En todos estos años de especialización estudiando dicho grado he aumentado conocimientos teniendo altas nociones en varios campos. Este aprendizaje también se ha visto mejorado desde que pertenezco al grupo [RoborescueUMA](https://www.linkedin.com/company/roborescue-uma/?originalSubdomain=es).
+En todos estos años de especialización estudiando dicho grado he aumentado conocimientos teniendo altas nociones en varios campos.
 
 Debido a lo anteriormente nombrado puedo decir que mis aptitudes contemplan conocimientos en Matlab y Simulink, C++, Python, Microcontroladores como Arduino y ESP, VHDL, ROS y Gazebo.
 
