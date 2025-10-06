@@ -20,3 +20,63 @@ Hablaremos de la proporcionalidad entre cada motor y el esfuerzo que realiza. Pa
 - Motor Trasero Derecho: F_z - M_z - M_x + M_y
 - Motor Trasero Izquierdo: F_z + M_z + M_x + M_y
 
+
+
+
+## Fórmulas
+- Matriz de Rotación
+
+X  Y Z
+
+0 -1 0
+
+1  0 0
+
+0  0 1
+
+X: Se convierte en +Y
+
+Y: Se convierte en -X
+
+Z: Se convierte en +Z
+
+- Fuerza en el Sistema Global (F, x, x_d, xdot, xdot_d, a_d y g son vectores de 3D)
+
+F = -kp * e_p - kv * e_v + m * (a_d + g) 
+
+e_p = x - x_d
+
+e_v = xdot - xdot_d
+
+T = mod(F)
+
+- Obtener R_d (El vector Z del dron es donde se aplicará la fuerza).
+
+Rz_d = F/mod(F)
+
+a_yaw = [cos(yaw_d), sin(yaw_d), 0]^T
+
+Ry_d = (Rz_d x a_yaw)/mod(Rz_d x a_yaw)
+
+Rx_d = Ry_d x Rz_d
+
+R_d = [Rx_d, Ry_d, Rz_d]
+
+- Obtener e_R
+
+R_d^T * R = R_e = I + phi^
+
+R^T * R_d = R_e^T = I - phi^
+
+R_e - R_e^T = 2*phi^
+
+phi = e_R = vee(R_d^T * R - R^T * R_d)/2
+
+- Obtener e_w
+
+
+
+
+
+
+
