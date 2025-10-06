@@ -62,6 +62,10 @@ Rx_d = Ry_d x Rz_d
 
 R_d = [Rx_d, Ry_d, Rz_d]
 
+- Obtener Rdot_d (derivada de R_d) y Rddot_d
+
+<img width="829" height="603" alt="image" src="https://github.com/user-attachments/assets/a70b026e-4d24-43b5-87a9-8c7f03cb28e5" />
+
 - Obtener e_R
 
 R_d^T * R = R_e = I + phi^
