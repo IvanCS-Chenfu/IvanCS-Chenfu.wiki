@@ -78,6 +78,7 @@ phi = e_R = vee(R_d^T * R - R^T * R_d)/2
 
 - Obtener e_w
 
+<img width="660" height="366" alt="image" src="https://github.com/user-attachments/assets/3036036b-48d3-4502-898f-253180cba110" />
 
 
 
