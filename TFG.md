@@ -84,4 +84,12 @@ phi = e_R = vee(R_d^T * R - R^T * R_d)/2
 
 
 
+Quiero ahora un nodo que se subscriba a /R_desired y a /ground_truth/vel
+
+La velocidad angular obtenida es respecto al sistema inercial. Para aplicar "w_b" en la fórmula, hay que pasarla al marco del dron.
+
+Invéntate una matriz de inercia J la cual se pueda modificar como parámetro.
+
+
+
 
