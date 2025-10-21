@@ -9,7 +9,7 @@
         - [Vivado y VHDL](https://github.com/IvanCS-Chenfu/VHDL/wiki)
         - [N8N](https://github.com/IvanCS-Chenfu/N8N/wiki)
         - [Robot Manipulador](https://github.com/IvanCS-Chenfu/Manipulator-Robot/wiki)
-        - [Imágenes Computador]()
+        - [Imágenes Computador](https://github.com/IvanCS-Chenfu/OpenCV/wiki)
    - Cursos
         - [Gemelos Digitales]()
         - [SurcontrolAcademy](https://github.com/IvanCS-Chenfu/SurcontrolAcademy/wiki)
