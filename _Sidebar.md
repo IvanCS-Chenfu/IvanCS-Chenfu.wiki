@@ -1,7 +1,7 @@
 - [Home](https://github.com/IvanCS-Chenfu/IvanCS-Chenfu/wiki)
    - Universidad
         - [Piero](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-IvanCS-Chenfu/tree/master)
-        - [TFG](https://github.com/IvanCS-Chenfu/IvanCS-Chenfu/wiki/TFG)
+        - [TFG](https://github.com/IvanCS-Chenfu/TFG/wiki)
    - Información
         - [ROS](https://github.com/IvanCS-Chenfu/IvanCS-Chenfu/wiki/ROS_Espa%C3%B1ol)
         - [Gazebo](https://github.com/IvanCS-Chenfu/Gazebo/wiki)
