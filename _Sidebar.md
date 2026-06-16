@@ -11,6 +11,7 @@
         - [N8N](https://github.com/IvanCS-Chenfu/N8N/wiki)
         - [Robot Manipulador](https://github.com/IvanCS-Chenfu/Manipulator-Robot/wiki)
         - [Imágenes Computador](https://github.com/IvanCS-Chenfu/OpenCV/wiki)
+        - [Métodos Matemáticos](https://github.com/IvanCS-Chenfu/M-todos-Matem-ticos/wiki)
    - Cursos
         - [Gemelos Digitales]()
         - [SurcontrolAcademy](https://github.com/IvanCS-Chenfu/SurcontrolAcademy/wiki)
